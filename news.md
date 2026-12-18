@@ -21,7 +21,14 @@ ____
 
 ## Upcoming
 
-### De Bouwput, Amsterdam - Januar 2027
+## LINEAGE 
+
+### De Bouwput, Amsterdam - 21.1-24.1-2027
+
+Marit Biemans | Hinke Schreuders | Marit Dik (curator)
+
+[De Bouwput](https://debouwput.com/agenda)
+
 
 ___
 
