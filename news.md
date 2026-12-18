@@ -32,7 +32,13 @@ Marit Biemans | Hinke Schreuders | Marit Dik (curator)
 
 ___
 
-### Jacob Smits Museum _ Februar 2027
+## OMARMD
+
+### Jacob Smits Museum, Mol, België - 14.2 - 29.8.2027
+
+Curator: Annelies Nagels
+
+[Jacob Smitsmuseum[(https://www.jakobsmits.be/opening-expo-omarmd)
 
 ____
 
